@@ -1,4 +1,6 @@
 ## 팀 규칙
+- [개발 전략]()
+- [코드 컨벤션](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/코드-컨벤션)
 
 ## 회의록
 - [1주차 : 첫 회의](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/첫날(20190812))

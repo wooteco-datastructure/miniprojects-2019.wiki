@@ -1,5 +1,6 @@
 ## 팀 규칙
-- [개발 전략]()
+- [팀 문화]()
+- [개발 전략](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/개발-전략)
 - [코드 컨벤션](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/코드-컨벤션)
 
 ## 회의록

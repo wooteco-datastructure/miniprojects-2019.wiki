@@ -13,30 +13,30 @@
 ## 1주차 기능상 부족한 점(수요일에 PR/목요일에 진짜 PR)
 
 - User
-    - [ ] 회원 탈퇴 (버디)
-    - 프론트 페이지 로그아웃 기능 연결 (myFeed.html) (버디)
-    - header에 로그아웃 연결 (버디)
-    - oauth 테스트 추가 (고래)
-    - oauth 비밀번호, 닉네임 null issue (고래)
+    - 회원 탈퇴 (고래)
+    - 프론트 페이지 로그아웃 기능 연결 (myFeed.html) (고래)
+    - header에 로그아웃 연결 (고래)
+    - ~~oauth 테스트 추가 (고래)~~
+    - ~~oauth 비밀번호, 닉네임 null issue (고래)~~
     - 마이페이지 유저 프로필 사진 기능 (올레)
 - Article
     - 연관관계 매핑 (버디, 션)
         - 수정 (버디, 션)
         - 삭제 (버디, 션)
-        - 조회 (이미지랑 비디오만 보여줌) (버디, 션)
+        - ~~조회 (이미지랑 비디오만 보여줌) (버디, 션)~~
             - ~~무한스크롤 (버디, 션, 올레)~~
         - myFeed controller 생성 (버디, 션)
     - 테스트(MockMultipartFile) - MockMvc? (슬로스)
     - 파일 저장 폴더 일자별 생성 (션)
-    - java system.getProperty 적용(file save path) (올레)
-    - 게시글 공유 (슬로스)
+    - ~~java system.getProperty 적용(file save path) (올레)~~
+    - ~~게시글 공유 (슬로스)~~
 
 - front page
     - article-edit.html 이쁘고 아름답게 보완 (올레)
 
 - 문서 (컨벤션, 테스트 관련 등등)
-    - code convention(고래)
-    - branch, commit convention (션)
+    - ~~code convention(고래)~~
+    - ~~branch, commit convention (션)~~
 
 ## 2주차에 구현할 기능(목요일에 다시 논의)
 

@@ -34,7 +34,7 @@
 - front page
     - article-edit.html 이쁘고 아름답게 보완 (올레)
 
-- 문서 (컨벤션, 테스트 관련 등등)
+- ~~문서 (컨벤션, 테스트 관련 등등)~~
     - ~~code convention(고래)~~
     - ~~branch, commit convention (션)~~
 

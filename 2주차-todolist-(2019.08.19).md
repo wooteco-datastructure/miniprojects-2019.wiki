@@ -26,7 +26,7 @@
         - ~~조회 (이미지랑 비디오만 보여줌) (버디, 션)~~
             - ~~무한스크롤 (버디, 션, 올레)~~
         - myFeed controller 생성 (버디, 션)
-    - 테스트(MockMultipartFile) - MockMvc? (슬로스)
+    - ~~ ArticleApiControllerTest, FileServiceTest(슬로스)~~
     - 파일 저장 폴더 일자별 생성 (션)
     - ~~java system.getProperty 적용(file save path) (올레)~~
     - ~~게시글 공유 (슬로스)~~

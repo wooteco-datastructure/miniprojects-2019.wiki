@@ -27,7 +27,7 @@
         - CRUD 테스트 (버디, 션)
         - myFeed controller 생성 (버디, 션)
     - ~~ArticleApiControllerTest, FileServiceTest(슬로스)~~
-    - 파일 저장 폴더 일자별 생성 (션)
+    - ~~파일 저장 폴더 일자별 생성 (슬로스, 올레)~~
     - ~~java system.getProperty 적용(file save path) (올레)~~
     - ~~게시글 공유 (슬로스)~~
 
@@ -68,3 +68,4 @@
 - DM
 - 게시글 작성시 위치 정보 (GPS)
     - 지도에서 관련 게시글 리스트 보여주기
+- 알람

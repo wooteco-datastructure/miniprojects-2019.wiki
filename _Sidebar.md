@@ -12,3 +12,4 @@
 
 ## 회고록
 - [1주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/1주차-회고)
+- [2주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2주차-회고)

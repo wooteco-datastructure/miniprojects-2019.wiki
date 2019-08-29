@@ -10,7 +10,9 @@
 - [2주차 : 기능 회의](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2주차-todolist-(2019.08.19))
 - [2주차 : 8.22 회의](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2주차-8.22-회의)
 - [2주차 : 8.23 회의](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-08.23)
+- [3주차 : 8.29 Todo](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/3주차-8.29-todo-list)
 
 ## 회고록
 - [1주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/1주차-회고)
 - [2주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2주차-회고)
+- [3주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/3주차-회고)

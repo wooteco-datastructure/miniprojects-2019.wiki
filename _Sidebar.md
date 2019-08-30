@@ -11,6 +11,7 @@
 - [2주차 : 8.22 회의](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2주차-8.22-회의)
 - [2주차 : 8.23 회의](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-08.23)
 - [3주차 : 8.29 Todo](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/3주차-8.29-todo-list)
+- [3주차 : 버그리포팅 결과](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/버그-리포팅-결과)
 
 ## 회고록
 - [1주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/1주차-회고)

@@ -18,3 +18,4 @@
 - [1주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/1주차-회고)
 - [2주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/2주차-회고)
 - [3주차 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/3주차-회고)
+- [마지막 회고](https://github.com/wooteco-datastructure/miniprojects-2019/wiki/마지막-회고)
